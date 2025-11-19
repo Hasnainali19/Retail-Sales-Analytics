@@ -1,0 +1,101 @@
+ProductID,ProductName,Category,Price
+1,Electronics Item 1,Electronics,161.92
+2,Electronics Item 2,Electronics,417.79
+3,Electronics Item 3,Electronics,220.39
+4,Electronics Item 4,Electronics,131.63
+5,Electronics Item 5,Electronics,21.75
+6,Electronics Item 6,Electronics,371.89
+7,Electronics Item 7,Electronics,362.52
+8,Electronics Item 8,Electronics,351.79
+9,Electronics Item 9,Electronics,433.07
+10,Electronics Item 10,Electronics,425.42
+11,Electronics Item 11,Electronics,226.72
+12,Electronics Item 12,Electronics,385.63
+13,Electronics Item 13,Electronics,342.54
+14,Electronics Item 14,Electronics,304.06
+15,Home & Kitchen Item 1,Home & Kitchen,203.09
+16,Home & Kitchen Item 2,Home & Kitchen,183.29
+17,Home & Kitchen Item 3,Home & Kitchen,306.76
+18,Home & Kitchen Item 4,Home & Kitchen,103.49
+19,Home & Kitchen Item 5,Home & Kitchen,140.73
+20,Home & Kitchen Item 6,Home & Kitchen,83.27
+21,Home & Kitchen Item 7,Home & Kitchen,235.84
+22,Home & Kitchen Item 8,Home & Kitchen,33.3
+23,Home & Kitchen Item 9,Home & Kitchen,197.08
+24,Home & Kitchen Item 10,Home & Kitchen,73.52
+25,Home & Kitchen Item 11,Home & Kitchen,473.82
+26,Home & Kitchen Item 12,Home & Kitchen,119.85
+27,Home & Kitchen Item 13,Home & Kitchen,136.94
+28,Home & Kitchen Item 14,Home & Kitchen,36.78
+29,Grocery Item 1,Grocery,11.71
+30,Grocery Item 2,Grocery,177.05
+31,Grocery Item 3,Grocery,305.34
+32,Grocery Item 4,Grocery,287.64
+33,Grocery Item 5,Grocery,255.23
+34,Grocery Item 6,Grocery,482.11
+35,Grocery Item 7,Grocery,387.39
+36,Grocery Item 8,Grocery,17.87
+37,Grocery Item 9,Grocery,307.97
+38,Grocery Item 10,Grocery,472.93
+39,Grocery Item 11,Grocery,343.93
+40,Grocery Item 12,Grocery,135.83
+41,Grocery Item 13,Grocery,303.7
+42,Grocery Item 14,Grocery,464.12
+43,Sports & Outdoors Item 1,Sports & Outdoors,437.56
+44,Sports & Outdoors Item 2,Sports & Outdoors,148.63
+45,Sports & Outdoors Item 3,Sports & Outdoors,188.67
+46,Sports & Outdoors Item 4,Sports & Outdoors,366.24
+47,Sports & Outdoors Item 5,Sports & Outdoors,228.43
+48,Sports & Outdoors Item 6,Sports & Outdoors,323.23
+49,Sports & Outdoors Item 7,Sports & Outdoors,194.12
+50,Sports & Outdoors Item 8,Sports & Outdoors,258.11
+51,Sports & Outdoors Item 9,Sports & Outdoors,179.21
+52,Sports & Outdoors Item 10,Sports & Outdoors,257.74
+53,Sports & Outdoors Item 11,Sports & Outdoors,12.87
+54,Sports & Outdoors Item 12,Sports & Outdoors,272.71
+55,Sports & Outdoors Item 13,Sports & Outdoors,19.07
+56,Sports & Outdoors Item 14,Sports & Outdoors,207.96
+57,Beauty & Personal Care Item 1,Beauty & Personal Care,488.6
+58,Beauty & Personal Care Item 2,Beauty & Personal Care,435.13
+59,Beauty & Personal Care Item 3,Beauty & Personal Care,382.32
+60,Beauty & Personal Care Item 4,Beauty & Personal Care,296.52
+61,Beauty & Personal Care Item 5,Beauty & Personal Care,288.22
+62,Beauty & Personal Care Item 6,Beauty & Personal Care,316.0
+63,Beauty & Personal Care Item 7,Beauty & Personal Care,301.28
+64,Beauty & Personal Care Item 8,Beauty & Personal Care,213.61
+65,Beauty & Personal Care Item 9,Beauty & Personal Care,409.68
+66,Beauty & Personal Care Item 10,Beauty & Personal Care,421.43
+67,Beauty & Personal Care Item 11,Beauty & Personal Care,70.55
+68,Beauty & Personal Care Item 12,Beauty & Personal Care,183.83
+69,Beauty & Personal Care Item 13,Beauty & Personal Care,262.18
+70,Beauty & Personal Care Item 14,Beauty & Personal Care,172.71
+71,Toys & Games Item 1,Toys & Games,142.87
+72,Toys & Games Item 2,Toys & Games,409.18
+73,Toys & Games Item 3,Toys & Games,183.36
+74,Toys & Games Item 4,Toys & Games,65.73
+75,Toys & Games Item 5,Toys & Games,388.65
+76,Toys & Games Item 6,Toys & Games,171.77
+77,Toys & Games Item 7,Toys & Games,273.05
+78,Toys & Games Item 8,Toys & Games,192.11
+79,Toys & Games Item 9,Toys & Games,142.88
+80,Toys & Games Item 10,Toys & Games,244.88
+81,Toys & Games Item 11,Toys & Games,394.56
+82,Toys & Games Item 12,Toys & Games,114.82
+83,Toys & Games Item 13,Toys & Games,92.28
+84,Toys & Games Item 14,Toys & Games,207.22
+85,Books Item 1,Books,398.93
+86,Books Item 2,Books,32.79
+87,Books Item 3,Books,210.72
+88,Books Item 4,Books,362.89
+89,Books Item 5,Books,19.7
+90,Books Item 6,Books,248.79
+91,Books Item 7,Books,35.13
+92,Books Item 8,Books,124.96
+93,Books Item 9,Books,113.01
+94,Books Item 10,Books,221.54
+95,Books Item 11,Books,287.82
+96,Books Item 12,Books,442.5
+97,Books Item 13,Books,311.83
+98,Books Item 14,Books,242.52
+99,Office Item 1,Office,42.87
+100,Office Item 2,Office,3.94
